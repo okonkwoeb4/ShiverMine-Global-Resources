@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Projects | ShiverMine Global Resources</title>
+
+    <meta name="description" content="Explore the project portfolio and business development opportunities of ShiverMine Global Resources across mining, construction, trading, importation, exportation and oil and gas.">
+
+    <meta name="keywords" content="ShiverMine Global Resources projects, mining projects, construction projects, infrastructure, trading, oil and gas, import export projects, Nigeria">
+
+    <meta name="author" content="ShiverMine Global Resources">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#071a35">
+
+    <meta property="og:title" content="Our Projects | ShiverMine Global Resources">
+    <meta property="og:description" content="Discover our project interests, portfolio and business opportunities across multiple industries.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="shivermine-logo.png">
+
+    <link rel="canonical" href="https://www.yourdomain.com/projects.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./ShiverMine Global Resources Corporate Logo.png" type="image/x-icon">
+
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #263447;
+            line-height: 1.7;
+            background: #fff;
+        }
+
+        :root {
+            --navy: #071a35;
+            --blue: #123d70;
+            --gold: #d8a52b;
+            --light: #f4f7fb;
+            --white: #fff;
+            --muted: #68788d;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            width: 100%;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* HEADER */
+
+        header {
+            background: var(--navy);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0,0,0,.15);
+        }
+
+        .navbar {
+            min-height: 85px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .brand-text h2 {
+            font-size: 18px;
+            line-height: 1.3;
+            color: white;
+        }
+
+        .brand-text span {
+            color: var(--gold);
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 23px;
+        }
+
+        .nav-links a {
+            color: white;
+            font-size: 13px;
+            font-weight: 500;
+            transition: .3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--gold);
+        }
+
+        .nav-links .contact-btn {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 11px 19px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+
+        .menu-toggle {
+            display: none;
+            border: none;
+            background: transparent;
+            color: white;
+            font-size: 29px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 460px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            background:
+                linear-gradient(rgba(4,19,41,.83), rgba(4,19,41,.88)),
+                url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85')
+                center/cover no-repeat;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            padding: 90px 20px;
+        }
+
+        .hero-label,
+        .section-label {
+            color: var(--gold);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 5vw, 58px);
+            line-height: 1.2;
+            margin: 18px 0;
+        }
+
+        .hero p {
+            max-width: 730px;
+            margin: auto;
+            color: #e1e8f1;
+            font-size: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 13px;
+            margin: 5px;
+            transition: .3s;
+        }
+
+        .btn-gold {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .btn-outline {
+            border: 1px solid white;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            background: white;
+            color: var(--navy);
+        }
+
+        .hero-buttons {
+            margin-top: 30px;
+        }
+
+        /* INTRODUCTION */
+
+        .intro {
+            padding: 85px 0 65px;
+            text-align: center;
+        }
+
+        .section-title {
+            color: var(--navy);
+            font-size: clamp(27px, 3vw, 38px);
+            line-height: 1.3;
+            margin: 12px 0 18px;
+        }
+
+        .intro p {
+            max-width: 850px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* PROJECT CATEGORIES */
+
+        .categories {
+            padding: 50px 0 80px;
+            background: var(--light);
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 18px;
+        }
+
+        .category-card {
+            padding: 28px 15px;
+            background: white;
+            text-align: center;
+            border-radius: 7px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.05);
+            transition: .3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-6px);
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .category-card .icon {
+            font-size: 34px;
+            color: var(--gold);
+        }
+
+        .category-card h3 {
+            font-size: 14px;
+            color: var(--navy);
+            margin-top: 12px;
+        }
+
+        /* PORTFOLIO */
+
+        .portfolio {
+            padding: 85px 0;
+        }
+
+        .portfolio-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .portfolio-heading p {
+            color: var(--muted);
+            font-size: 14px;
+            max-width: 750px;
+            margin: auto;
+        }
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 30px 0 40px;
+        }
+
+        .filter-btn {
+            border: 1px solid #dce2ea;
+            background: white;
+            color: var(--navy);
+            padding: 10px 18px;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .filter-btn:hover,
+        .filter-btn.active {
+            background: var(--navy);
+            border-color: var(--navy);
+            color: white;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .project-card {
+            border-radius: 8px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 5px 25px rgba(10,30,60,.09);
+            transition: .3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 32px rgba(10,30,60,.15);
+        }
+
+        .project-image {
+            position: relative;
+            height: 225px;
+            overflow: hidden;
+        }
+
+        .project-image img {
+            height: 100%;
+            object-fit: cover;
+            transition: .5s;
+        }
+
+        .project-card:hover .project-image img {
+            transform: scale(1.06);
+        }
+
+        .status {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            padding: 6px 12px;
+            border-radius: 3px;
+            font-size: 10px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: .5px;
+        }
+
+        .completed {
+            background: #e0f5e9;
+            color: #16713d;
+        }
+
+        .ongoing {
+            background: #fff0cf;
+            color: #95620c;
+        }
+
+        .upcoming {
+            background: #dfeafa;
+            color: #194c86;
+        }
+
+        .project-info {
+            padding: 23px;
+        }
+
+        .project-category {
+            color: var(--gold);
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .project-info h3 {
+            color: var(--navy);
+            font-size: 18px;
+            margin: 9px 0;
+        }
+
+        .project-info p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 15px;
+        }
+
+        .project-meta {
+            border-top: 1px solid #edf0f4;
+            padding-top: 13px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            color: #6d7a8b;
+            font-size: 11px;
+        }
+
+        .project-meta span {
+            font-weight: 600;
+        }
+
+        .no-results {
+            display: none;
+            text-align: center;
+            padding: 30px;
+            color: var(--muted);
+            grid-column: 1 / -1;
+        }
+
+        /* PROJECT APPROACH */
+
+        .approach {
+            padding: 85px 0;
+            background: var(--navy);
+            color: white;
+            text-align: center;
+        }
+
+        .approach h2 {
+            font-size: 34px;
+            margin: 12px 0;
+        }
+
+        .approach-intro {
+            color: #c7d2df;
+            max-width: 780px;
+            margin: auto;
+            font-size: 14px;
+        }
+
+        .approach-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 45px;
+        }
+
+        .approach-item {
+            padding: 30px 22px;
+            border: 1px solid rgba(255,255,255,.15);
+            border-radius: 7px;
+            background: rgba(255,255,255,.04);
+        }
+
+        .approach-item .icon {
+            font-size: 35px;
+            color: var(--gold);
+        }
+
+        .approach-item h3 {
+            font-size: 17px;
+            margin: 12px 0;
+        }
+
+        .approach-item p {
+            color: #c7d2df;
+            font-size: 13px;
+        }
+
+        /* CTA */
+
+        .cta {
+            padding: 80px 0;
+            text-align: center;
+            background: var(--light);
+        }
+
+        .cta h2 {
+            color: var(--navy);
+            font-size: 32px;
+            margin: 12px 0;
+        }
+
+        .cta p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 25px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #041226;
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 35px;
+        }
+
+        footer h3 {
+            color: var(--gold);
+            font-size: 16px;
+            margin-bottom: 18px;
+        }
+
+        footer p,
+        footer a {
+            color: #c2cbd6;
+            font-size: 13px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin: 9px 0;
+        }
+
+        footer a:hover {
+            color: var(--gold);
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,.12);
+            padding-top: 20px;
+            color: #9aa8ba;
+            font-size: 12px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 1000px) {
+            .category-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .nav-links {
+                gap: 13px;
+            }
+
+            .project-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 85px;
+                left: 0;
+                width: 100%;
+                background: var(--navy);
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px 5%;
+                gap: 0;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .nav-links a {
+                padding: 12px 0;
+                border-bottom: 1px solid rgba(255,255,255,.1);
+            }
+
+            .nav-links .contact-btn {
+                text-align: center;
+                margin-top: 12px;
+            }
+
+            .approach-grid,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media(max-width: 550px) {
+            .project-grid,
+            .category-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .brand-text h2 {
+                font-size: 15px;
+            }
+
+            .brand img {
+                width: 52px;
+                height: 52px;
+            }
+
+            .hero {
+                min-height: 390px;
+            }
+        }
+    </style>
+
+    <!-- Organization structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "ShiverMine Global Resources",
+      "url": "https://www.yourdomain.com/",
+      "logo": "https://www.yourdomain.com/shivermine-logo.png",
+      "description": "A diversified business enterprise operating across mining, construction, trading, international commerce and energy-related sectors."
+    }
+    </script>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="brand">
+            <img src="./ShiverMine Global Resources Corporate Logo.png"
+                 alt="ShiverMine Global Resources Logo">
+
+            <div class="brand-text">
+                <h2>SHIVERMINE</h2>
+                <span>GLOBAL RESOURCES</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="industries.html">Industries</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html" class="contact-btn">Contact Us</a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="hero-content">
+
+        <span class="hero-label">Our Project Portfolio</span>
+
+        <h1>Projects That Create Opportunities</h1>
+
+        <p>
+            Exploring business opportunities, developing strategic
+            partnerships and contributing to progress across
+            multiple industries.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="projects.html" class="btn btn-gold">
+                Explore Projects
+            </a>
+
+            <a href="projects.html" class="btn btn-outline">
+                Discuss a Project
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+
+<section class="intro">
+    <div class="container">
+
+        <span class="section-label">Our Commitment</span>
+
+        <h2 class="section-title">
+            Turning Opportunities Into Business Value
+        </h2>
+
+        <p>
+            At ShiverMine Global Resources, we recognise the importance
+            of practical business initiatives, sustainable partnerships
+            and strategic investments. Our project interests span
+            mining, construction, commercial trading, international
+            trade and oil and gas. We are committed to building
+            relationships that support responsible business development
+            and long-term economic value.
+        </p>
+
+    </div>
+</section>
+
+<!-- PROJECT CATEGORIES -->
+
+<section class="categories">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-label">Project Areas</span>
+            <h2 class="section-title">Our Project Categories</h2>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <div class="icon">⛏</div>
+                <h3>Mining Projects</h3>
+            </div>
+
+            <div class="category-card">
+                <div class="icon">🏗</div>
+                <h3>Construction Projects</h3>
+            </div>
+
+            <div class="category-card">
+                <div class="icon">📦</div>
+                <h3>Trading Projects</h3>
+            </div>
+
+            <div class="category-card">
+                <div class="icon">🚢</div>
+                <h3>Import & Export</h3>
+            </div>
+
+            <div class="category-card">
+                <div class="icon">⚡</div>
+                <h3>Energy & Oil Projects</h3>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT PORTFOLIO -->
+
+<section class="portfolio" id="portfolio">
+    <div class="container">
+
+        <div class="portfolio-heading">
+
+            <span class="section-label">Project Showcase</span>
+
+            <h2 class="section-title">
+                Our Projects & Business Opportunities
+            </h2>
+
+            <p>
+                Explore the different areas within our project
+                portfolio. Project descriptions and status information
+                should be updated with verified company records.
+            </p>
+
+        </div>
+
+        <!-- FILTER BUTTONS -->
+
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All Projects
+            </button>
+
+            <button class="filter-btn" data-filter="mining">
+                Mining
+            </button>
+
+            <button class="filter-btn" data-filter="construction">
+                Construction
+            </button>
+
+            <button class="filter-btn" data-filter="trading">
+                Trading
+            </button>
+
+            <button class="filter-btn" data-filter="import">
+                Import & Export
+            </button>
+
+            <button class="filter-btn" data-filter="energy">
+                Oil & Gas
+            </button>
+
+        </div>
+
+        <!-- PROJECT CARDS -->
+
+        <div class="project-grid" id="projectGrid">
+
+            <!-- PROJECT 1 -->
+
+            <article class="project-card" data-category="mining">
+
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80"
+                         alt="Mineral resources and mining project">
+                    <span class="status upcoming">Upcoming</span>
+                </div>
+
+                <div class="project-info">
+
+                    <span class="project-category">Mining</span>
+
+                    <h3>Mineral Resources Development</h3>
+
+                    <p>
+                        Exploration of opportunities in mineral
+                        sourcing, processing and responsible
+                        resource development through qualified
+                        partnerships.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>Sector: Mining</span>
+                        <span>Stage: Proposed</span>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- PROJECT 2 -->
+
+            <article class="project-card" data-category="construction">
+
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80"
+                         alt="Building and construction project">
+                    <span class="status ongoing">Ongoing</span>
+                </div>
+
+                <div class="project-info">
+
+                    <span class="project-category">Construction</span>
+
+                    <h3>Infrastructure Development</h3>
+
+                    <p>
+                        Business opportunities in building,
+                        infrastructure, civil engineering and
+                        construction-related support services.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>Sector: Construction</span>
+                        <span>Stage: Development</span>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- PROJECT 3 -->
+
+            <article class="project-card" data-category="trading">
+
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=80"
+                         alt="Commercial trading and supply project">
+                    <span class="status ongoing">Ongoing</span>
+                </div>
+
+                <div class="project-info">
+
+                    <span class="project-category">General Trading</span>
+
+                    <h3>Commercial Supply & Distribution</h3>
+
+                    <p>
+                        Developing commercial relationships for
+                        sourcing, procurement and distribution
+                        of goods and merchandise.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>Sector: Trading</span>
+                        <span>Stage: Development</span>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- PROJECT 4 -->
+
+            <article class="project-card" data-category="import">
+
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80"
+                         alt="International shipping and export project">
+                    <span class="status upcoming">Upcoming</span>
+                </div>
+
+                <div class="project-info">
+
+                    <span class="project-category">Import & Export</span>
+
+                    <h3>International Trade Expansion</h3>
+
+                    <p>
+                        Exploring international sourcing,
+                        importation, exportation and cross-border
+                        commercial partnerships.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>Sector: International Trade</span>
+                        <span>Stage: Proposed</span>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- PROJECT 5 -->
+
+            <article class="project-card" data-category="energy">
+
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80"
+                         alt="Energy and oil industry project">
+                    <span class="status upcoming">Upcoming</span>
+                </div>
+
+                <div class="project-info">
+
+                    <span class="project-category">Oil & Gas</span>
+
+                    <h3>Energy Sector Opportunities</h3>
+
+                    <p>
+                        Exploring opportunities in energy-related
+                        supply, logistics and petroleum industry
+                        partnerships.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>Sector: Oil & Gas</span>
+                        <span>Stage: Proposed</span>
+                    </div>
+
+                </div>
+            </article>
+
+            <!-- PROJECT 6 -->
+
+            <article class="project-card" data-category="trading">
+
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80"
+                         alt="Commercial exchange and business project">
+                    <span class="status upcoming">Upcoming</span>
+                </div>
+
+                <div class="project-info">
+
+                    <span class="project-category">Exchange</span>
+
+                    <h3>Commercial Exchange Opportunities</h3>
+
+                    <p>
+                        Developing compliant business relationships
+                        and exploring commercial transaction
+                        opportunities through authorised channels.
+                    </p>
+
+                    <div class="project-meta">
+                        <span>Sector: Exchange</span>
+                        <span>Stage: Proposed</span>
+                    </div>
+
+                </div>
+            </article>
+
+            <div class="no-results" id="noResults">
+                No projects found in this category.
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECT MANAGEMENT APPROACH -->
+
+<section class="approach">
+    <div class="container">
+
+        <span class="section-label">Our Project Philosophy</span>
+
+        <h2>What Guides Our Projects</h2>
+
+        <p class="approach-intro">
+            We approach business projects with a commitment
+            to professionalism, responsible planning,
+            strategic partnerships and sustainable value creation.
+        </p>
+
+        <div class="approach-grid">
+
+            <div class="approach-item">
+                <div class="icon">◆</div>
+                <h3>Strategic Planning</h3>
+                <p>
+                    We value careful assessment, structured planning
+                    and clearly defined project objectives.
+                </p>
+            </div>
+
+            <div class="approach-item">
+                <div class="icon">◇</div>
+                <h3>Quality & Professionalism</h3>
+                <p>
+                    We promote professional standards, accountability
+                    and quality throughout business engagements.
+                </p>
+            </div>
+
+            <div class="approach-item">
+                <div class="icon">✦</div>
+                <h3>Partnership & Growth</h3>
+                <p>
+                    We believe collaboration and dependable
+                    partnerships create opportunities for growth.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+    <div class="container">
+
+        <span class="section-label">Business Opportunities</span>
+
+        <h2>Have a Project in Mind?</h2>
+
+        <p>
+            We welcome discussions with investors, contractors,
+            suppliers, business partners and organisations
+            interested in exploring opportunities with us.
+        </p>
+
+        <a href="contact.html" class="btn btn-gold">
+            Contact Our Team
+        </a>
+
+        <a href="industries.html" class="btn btn-outline"
+           style="color:#071a35;border-color:#071a35">
+            Explore Our Industries
+        </a>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+                <h3>SHIVERMINE GLOBAL RESOURCES</h3>
+
+                <p>
+                    A diversified business enterprise focused on
+                    mining, construction, trading, international
+                    commerce and energy-related opportunities.
+                    Building connections and creating opportunities
+                    across industries.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="industries.html">Industries</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Project Sectors</h3>
+
+                <ul>
+                    <li><a href="industries.html#mining">Mining</a></li>
+                    <li><a href="industries.html#construction">Construction</a></li>
+                    <li><a href="industries.html#trading">Trading</a></li>
+                    <li><a href="industries.html#import-export">Import & Export</a></li>
+                    <li><a href="industries.html#oil-gas">Oil & Gas</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            &copy; <span id="year"></span>
+            ShiverMine Global Resources. All Rights Reserved.
+        </div>
+
+    </div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+        const isOpen = navLinks.classList.toggle("show");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.innerHTML = isOpen ? "&times;" : "☰";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+        link.addEventListener("click", () => {
+            navLinks.classList.remove("show");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.innerHTML = "☰";
+        });
+    });
+
+    // Project category filtering
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+    const noResults = document.getElementById("noResults");
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", function () {
+
+            filterButtons.forEach(btn =>
+                btn.classList.remove("active")
+            );
+
+            this.classList.add("active");
+
+            const selectedCategory = this.dataset.filter;
+            let visibleCount = 0;
+
+            projectCards.forEach(card => {
+
+                const matches =
+                    selectedCategory === "all" ||
+                    card.dataset.category === selectedCategory;
+
+                card.style.display = matches ? "block" : "none";
+
+                if (matches) visibleCount++;
+            });
+
+            noResults.style.display =
+                visibleCount === 0 ? "block" : "none";
+        });
+    });
+
+    // Automatic copyright year
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>

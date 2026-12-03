@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | ShiverMine Global Resources</title>
+
+<meta name="description" content="Discover ShiverMine Global Resources, a diversified company operating in mining, construction, trading, importation, exchange, and oil and gas.">
+<meta name="keywords" content="ShiverMine Global Resources, mining, construction, oil and gas, importation, trading, exchange, mineral resources">
+<meta name="author" content="ShiverMine Global Resources">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#081b35">
+
+<meta property="og:title" content="About ShiverMine Global Resources">
+<meta property="og:description" content="Building Value. Powering Progress.">
+<meta property="og:type" content="website">
+<link rel="shortcut icon" href="./ShiverMine Global Resources Corporate Logo.png" type="image/x-icon">
+
+
+<style>
+:root {
+    --navy: #081b35;
+    --blue: #12396a;
+    --gold: #d8a63d;
+    --gold-light: #f1c86a;
+    --white: #ffffff;
+    --ink: #172235;
+    --muted: #687487;
+    --light: #f5f7fa;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1160px, 92%);
+    margin: auto;
+}
+
+/* TOP BAR */
+
+.topbar {
+    background: #06152a;
+    color: white;
+    padding: 9px 0;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.topbar .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* NAVIGATION */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px #00000012;
+}
+
+nav {
+    min-height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 175px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.navlinks a {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.navlinks a:hover,
+.navlinks .active {
+    color: var(--gold);
+}
+
+.contact-btn {
+    background: var(--navy);
+    color: white !important;
+    padding: 12px 18px;
+}
+
+.menu {
+    display: none;
+    font-size: 27px;
+    background: none;
+    border: none;
+    color: var(--navy);
+    cursor: pointer;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    color: white;
+
+    background:
+    linear-gradient(90deg,
+    rgba(5,19,39,.96),
+    rgba(7,27,53,.75)),
+    url("https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.hero-content {
+    padding: 75px 0;
+}
+
+.eyebrow {
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 67px);
+    line-height: 1.12;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--gold-light);
+}
+
+.hero p {
+    max-width: 680px;
+    color: #e1e8f0;
+    font-size: 16px;
+}
+
+.breadcrumb {
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.breadcrumb a {
+    color: var(--gold-light);
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.section-title span {
+    color: #bd8529;
+}
+
+.section-text {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.heading {
+    margin-bottom: 35px;
+}
+
+.heading .eyebrow {
+    color: #bd8529;
+}
+
+/* COMPANY INTRODUCTION */
+
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.logo-box {
+    background: #f1f3f6;
+    min-height: 340px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-box img {
+    width: 100%;
+    max-height: 310px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.intro-content p {
+    margin-bottom: 16px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.intro-content .lead {
+    font-size: 17px;
+    color: #3d4a5c;
+}
+
+/* MISSION AND VISION */
+
+.mission-section {
+    background: var(--light);
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.mission-card {
+    background: white;
+    padding: 30px;
+    border-top: 4px solid var(--gold);
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.mission-card .icon {
+    font-size: 32px;
+    color: var(--gold);
+}
+
+.mission-card h3 {
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.mission-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* BUSINESS DIVISIONS */
+
+.divisions {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+}
+
+.division-card {
+    border: 1px solid #e4e8ee;
+    padding: 22px 16px;
+    transition: .3s;
+}
+
+.division-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    box-shadow: 0 8px 25px #00000010;
+}
+
+.division-card .icon {
+    font-size: 30px;
+    color: #bd8529;
+}
+
+.division-card h3 {
+    font-size: 15px;
+    margin: 12px 0;
+}
+
+.division-card p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* CORE VALUES */
+
+.values-section {
+    background: var(--light);
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.value-card {
+    background: white;
+    padding: 27px;
+    border: 1px solid #edf0f4;
+    transition: .3s;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.value-card .number {
+    color: #bd8529;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.value-card h3 {
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.value-card p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* COMMITMENT */
+
+.commitment {
+    background:
+    linear-gradient(90deg,
+    rgba(5,19,39,.96),
+    rgba(7,27,53,.85)),
+    url("https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+
+    color: white;
+}
+
+.commitment h2 {
+    font-size: clamp(32px, 4vw, 45px);
+    margin-bottom: 20px;
+}
+
+.commitment h2 span {
+    color: var(--gold-light);
+}
+
+.commitment p {
+    color: #dce4ee;
+    max-width: 750px;
+    font-size: 14px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    background: linear-gradient(110deg, #c28b2c, #f1c86a);
+    color: #101d30;
+    padding: 14px 23px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background: #06152a;
+    color: white;
+    padding: 45px 0 18px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 35px;
+}
+
+.footer-logo {
+    width: 190px;
+    background: white;
+}
+
+footer h3 {
+    margin-bottom: 13px;
+    font-size: 15px;
+}
+
+footer p,
+footer a {
+    font-size: 12px;
+    color: #c4cfdd;
+}
+
+footer a {
+    display: block;
+    margin: 8px 0;
+}
+
+footer a:hover {
+    color: var(--gold-light);
+}
+
+.copyright {
+    border-top: 1px solid #ffffff22;
+    margin-top: 30px;
+    padding-top: 16px;
+    color: #aab7c8;
+    font-size: 11px;
+}
+
+/* RESPONSIVENESS */
+
+@media(max-width: 900px) {
+
+    .intro {
+        grid-template-columns: 1fr;
+    }
+
+    .divisions {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 650px) {
+
+    .menu {
+        display: block;
+    }
+
+    .navlinks {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 25px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .navlinks.open {
+        display: flex;
+    }
+
+    .mission-grid,
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .divisions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 420px) {
+
+    .divisions {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    <div class="container">
+        <span>Building Value. Powering Progress.</span>
+        <span>Mining | Construction | Trading | Exchange | Oil & Gas</span>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav class="container">
+
+    <a href="index.html" class="logo">
+        <img src="./ShiverMine Global Resources Corporate Logo.png"
+        alt="ShiverMine Global Resources Logo">
+    </a>
+
+    <button class="menu" id="menuBtn">☰</button>
+
+    <div class="navlinks" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="industries.html">Industries</a>
+        <a href="projects.html">Projects</a>
+        <a href="media.html">Media</a>
+        <a href="contact.html" class="contact-btn">Contact Us</a>
+    </div>
+
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="container hero-content">
+
+    <p class="eyebrow">Get to know us</p>
+
+    <h1>
+        About <span>ShiverMine</span><br>
+        Global Resources
+    </h1>
+
+    <p>
+        A diversified company focused on connecting natural
+        resources, infrastructure, commerce and energy
+        opportunities through dependable services and
+        strategic partnerships.
+    </p>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / About Us
+    </div>
+
+</div>
+</section>
+
+<!-- COMPANY INTRODUCTION -->
+
+<section>
+<div class="container intro">
+
+    <div class="logo-box">
+        <img src="./ShiverMine Global Resources Corporate Logo.png"
+        alt="ShiverMine Global Resources Corporate Logo">
+    </div>
+
+    <div class="intro-content">
+
+        <p class="eyebrow">Who We Are</p>
+
+        <h2 class="section-title">
+            One Company.<br>
+            <span>Many Possibilities.</span>
+        </h2>
+
+        <p class="lead">
+            ShiverMine Global Resources is a diversified
+            company with business interests spanning mining,
+            construction, trading and importation,
+            exchange-related activities, and oil and gas.
+        </p>
+
+        <p>
+            We aim to create value by bringing together
+            resources, products, services and business
+            relationships across important sectors of the
+            economy.
+        </p>
+
+        <p>
+            Our approach is grounded in professionalism,
+            integrity, responsible business conduct and a
+            clear understanding of the needs of our clients
+            and partners.
+        </p>
+
+        <p>
+            From natural resource opportunities and
+            infrastructure projects to the movement of goods
+            and energy-sector services, our ambition is to
+            build productive relationships and contribute
+            to sustainable economic progress.
+        </p>
+
+    </div>
+
+</div>
+</section>
+
+<!-- MISSION AND VISION -->
+
+<section class="mission-section">
+<div class="container">
+
+    <div class="heading">
+        <p class="eyebrow">Our Direction</p>
+
+        <h2 class="section-title">
+            Purpose That Guides
+            <span>Our Progress</span>
+        </h2>
+
+        <p class="section-text">
+            Our mission and vision express the direction
+            we are working towards as the company develops
+            its operations and partnerships.
+        </p>
+    </div>
+
+    <div class="mission-grid">
+
+        <div class="mission-card">
+            <div class="icon">◎</div>
+            <h3>Our Mission</h3>
+
+            <p>
+                To deliver dependable products and services
+                across our areas of operation by building
+                trusted partnerships, pursuing responsible
+                business practices and creating value for
+                clients, stakeholders and communities.
+            </p>
+        </div>
+
+        <div class="mission-card">
+            <div class="icon">◇</div>
+            <h3>Our Vision</h3>
+
+            <p>
+                To grow into a respected and diversified
+                global resources company, recognised for
+                integrity, quality service, innovation and
+                meaningful contributions to economic
+                development.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- BUSINESS DIVISIONS -->
+
+<section>
+<div class="container">
+
+    <div class="heading">
+        <p class="eyebrow">What We Do</p>
+
+        <h2 class="section-title">
+            Our Business <span>Divisions</span>
+        </h2>
+
+        <p class="section-text">
+            Our business model brings together complementary
+            sectors with opportunities for collaboration,
+            responsible growth and long-term value creation.
+        </p>
+    </div>
+
+    <div class="divisions">
+
+        <div class="division-card">
+            <div class="icon">⛏</div>
+            <h3>Mining & Minerals</h3>
+            <p>
+                Mineral resources, exploration,
+                extraction support and commodities.
+            </p>
+        </div>
+
+        <div class="division-card">
+            <div class="icon">▥</div>
+            <h3>Construction</h3>
+            <p>
+                Building, civil works, engineering
+                and infrastructure development.
+            </p>
+        </div>
+
+        <div class="division-card">
+            <div class="icon">⇄</div>
+            <h3>Trading & Importation</h3>
+            <p>
+                Sourcing, import, export, procurement
+                and distribution of goods.
+            </p>
+        </div>
+
+        <div class="division-card">
+            <div class="icon">◎</div>
+            <h3>Exchange</h3>
+            <p>
+                Permitted exchange-related and
+                commercial business activities.
+            </p>
+        </div>
+
+        <div class="division-card">
+            <div class="icon">♨</div>
+            <h3>Oil & Gas</h3>
+            <p>
+                Energy-sector opportunities, products
+                trading and related services.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CORE VALUES -->
+
+<section class="values-section">
+<div class="container">
+
+    <div class="heading">
+        <p class="eyebrow">What We Stand For</p>
+
+        <h2 class="section-title">
+            Our <span>Core Values</span>
+        </h2>
+
+        <p class="section-text">
+            The principles that shape how we work,
+            make decisions and build relationships.
+        </p>
+    </div>
+
+    <div class="values-grid">
+
+        <div class="value-card">
+            <div class="number">01 / TRUST</div>
+            <h3>Integrity & Transparency</h3>
+            <p>
+                We value honesty, accountability and
+                clear communication in our business dealings.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="number">02 / PEOPLE</div>
+            <h3>Respect & Partnership</h3>
+            <p>
+                We seek constructive relationships with
+                clients, employees, suppliers and communities.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="number">03 / QUALITY</div>
+            <h3>Professional Excellence</h3>
+            <p>
+                We strive for high standards, careful
+                execution and continuous improvement.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="number">04 / SAFETY</div>
+            <h3>Responsibility & Safety</h3>
+            <p>
+                We recognise the importance of safe
+                operations, environmental care and compliance.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="number">05 / IDEAS</div>
+            <h3>Innovation</h3>
+            <p>
+                We remain open to better methods,
+                new opportunities and practical solutions.
+            </p>
+        </div>
+
+        <div class="value-card">
+            <div class="number">06 / FUTURE</div>
+            <h3>Sustainable Value</h3>
+            <p>
+                We focus on building enduring value and
+                contributing positively to the places
+                where we operate.
+            </p>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- CORPORATE COMMITMENT -->
+
+<section class="commitment">
+<div class="container">
+
+    <p class="eyebrow">Our Commitment</p>
+
+    <h2>
+        Building Value.<br>
+        <span>Powering Progress.</span>
+    </h2>
+
+    <p>
+        We are committed to developing a business known
+        for reliability, responsible conduct and strong
+        partnerships. We welcome conversations with
+        clients, suppliers, investors and organisations
+        interested in exploring opportunities with
+        ShiverMine Global Resources.
+    </p>
+
+    <a href="contact.html" class="button">
+        CONNECT WITH OUR TEAM →
+    </a>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+    <div class="footer-grid">
+
+        <div>
+            <img src="./ShiverMine Global Resources Corporate Logo.png"
+            alt="ShiverMine Logo"
+            class="footer-logo">
+
+            <p>Building Value. Powering Progress.</p>
+        </div>
+
+        <div>
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+        </div>
+
+        <div>
+            <h3>Connect</h3>
+            <a href="contact.html">Contact Us</a>
+            <a href="media.html">Media Centre</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © <span id="year"></span>
+        ShiverMine Global Resources.
+        All Rights Reserved.
+    </div>
+
+</div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    navLinks.classList.toggle("open");
+
+    menuBtn.textContent =
+        navLinks.classList.contains("open") ? "×" : "☰";
+
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("open");
+        menuBtn.textContent = "☰";
+    });
+
+});
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery | ShiverMine Global Resources</title>
+
+    <meta name="description" content="Explore the ShiverMine Global Resources gallery featuring photographs and videos of mining, construction, trading, importation, exportation and oil and gas activities.">
+
+    <meta name="keywords" content="ShiverMine Global Resources gallery, company pictures, company videos, mining photographs, construction projects, business gallery, oil and gas">
+
+    <meta name="author" content="ShiverMine Global Resources">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#071a35">
+
+    <meta property="og:title" content="Gallery | ShiverMine Global Resources">
+    <meta property="og:description" content="View photographs and videos showcasing ShiverMine Global Resources and its business sectors.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="shivermine-logo.png">
+
+    <link rel="canonical" href="https://www.yourdomain.com/gallery.html">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="shortcut icon" href="./ShiverMine Global Resources Corporate Logo.png" type="image/x-icon">
+
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #263447;
+            background: #fff;
+            line-height: 1.7;
+        }
+
+        :root {
+            --navy: #071a35;
+            --blue: #123d70;
+            --gold: #d8a52b;
+            --light: #f4f7fb;
+            --white: #fff;
+            --muted: #68788d;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* HEADER */
+
+        header {
+            background: var(--navy);
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 3px 15px rgba(0,0,0,.15);
+        }
+
+        .navbar {
+            min-height: 85px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .brand img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .brand-text h2 {
+            font-size: 18px;
+            line-height: 1.3;
+            color: white;
+        }
+
+        .brand-text span {
+            color: var(--gold);
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .nav-links a {
+            color: white;
+            font-size: 13px;
+            font-weight: 500;
+            transition: .3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--gold);
+        }
+
+        .nav-links .contact-btn {
+            background: var(--gold);
+            color: var(--navy);
+            padding: 11px 19px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+
+        .menu-toggle {
+            display: none;
+            border: none;
+            background: transparent;
+            color: white;
+            font-size: 29px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 430px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+
+            background:
+                linear-gradient(rgba(4,19,41,.84), rgba(4,19,41,.88)),
+                url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1800&q=85')
+                center/cover no-repeat;
+        }
+
+        .hero-content {
+            max-width: 850px;
+            padding: 90px 20px;
+        }
+
+        .hero-label,
+        .section-label {
+            color: var(--gold);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 5vw, 58px);
+            line-height: 1.2;
+            margin: 18px 0;
+        }
+
+        .hero p {
+            max-width: 750px;
+            margin: auto;
+            color: #e1e8f1;
+            font-size: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 700;
+            margin: 5px;
+            transition: .3s;
+        }
+
+        .btn-gold {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .btn-outline {
+            border: 1px solid white;
+            color: white;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            background: white;
+            color: var(--navy);
+        }
+
+        .hero-buttons {
+            margin-top: 30px;
+        }
+
+        /* INTRODUCTION */
+
+        .intro {
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+
+        .section-title {
+            color: var(--navy);
+            font-size: clamp(27px, 3vw, 38px);
+            line-height: 1.3;
+            margin: 12px 0 18px;
+        }
+
+        .intro p {
+            max-width: 850px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* GALLERY NAVIGATION */
+
+        .gallery-navigation {
+            background: var(--light);
+            padding: 30px 0;
+        }
+
+        .gallery-tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .tab-btn {
+            padding: 13px 25px;
+            background: white;
+            color: var(--navy);
+            border: 1px solid #dce2ea;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 13px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .tab-btn:hover,
+        .tab-btn.active {
+            background: var(--navy);
+            color: white;
+            border-color: var(--navy);
+        }
+
+        /* GALLERY SECTIONS */
+
+        .gallery-section {
+            padding: 80px 0;
+            display: none;
+        }
+
+        .gallery-section.active {
+            display: block;
+        }
+
+        .gallery-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .gallery-heading p {
+            max-width: 750px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* FILTERS */
+
+        .filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 30px 0 40px;
+        }
+
+        .filter-btn {
+            padding: 9px 17px;
+            border: 1px solid #dce2ea;
+            background: white;
+            color: var(--navy);
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--navy);
+        }
+
+        /* PHOTO GRID */
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            height: 260px;
+            border-radius: 8px;
+            background: #e9edf2;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0,0,0,.08);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: .5s;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 20px;
+            color: white;
+            background: linear-gradient(
+                transparent 25%,
+                rgba(3,15,33,.88)
+            );
+            opacity: 0;
+            transition: .3s;
+        }
+
+        .gallery-item:hover .gallery-overlay,
+        .gallery-item:focus-within .gallery-overlay {
+            opacity: 1;
+        }
+
+        .gallery-overlay h3 {
+            font-size: 17px;
+        }
+
+        .gallery-overlay p {
+            font-size: 12px;
+            color: #e1e8f1;
+        }
+
+        .view-icon {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 40px;
+            height: 40px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: var(--gold);
+            color: var(--navy);
+            font-size: 20px;
+        }
+
+        /* VIDEO GRID */
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .video-card {
+            background: var(--light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,.07);
+        }
+
+        .video-frame {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background: #000;
+        }
+
+        .video-frame video {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .video-info {
+            padding: 20px;
+        }
+
+        .video-info h3 {
+            color: var(--navy);
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .video-info p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        .video-category {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--gold);
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* LIGHTBOX */
+
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,.93);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            padding: 30px;
+            z-index: 2000;
+        }
+
+        .lightbox.show {
+            display: flex;
+        }
+
+        .lightbox-content {
+            max-width: 1000px;
+            max-height: 85vh;
+            text-align: center;
+        }
+
+        .lightbox-content img {
+            max-height: 75vh;
+            max-width: 100%;
+            object-fit: contain;
+            margin: auto;
+            border-radius: 5px;
+        }
+
+        .lightbox-caption {
+            color: white;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 38px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+        }
+
+        /* EMPTY MESSAGE */
+
+        .empty-message {
+            display: none;
+            text-align: center;
+            padding: 30px;
+            color: var(--muted);
+            grid-column: 1 / -1;
+        }
+
+        /* CTA */
+
+        .cta {
+            background: var(--navy);
+            padding: 75px 0;
+            text-align: center;
+            color: white;
+        }
+
+        .cta h2 {
+            font-size: 32px;
+            margin: 12px 0;
+        }
+
+        .cta p {
+            color: #c7d2df;
+            font-size: 14px;
+            max-width: 750px;
+            margin: auto auto 25px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #041226;
+            color: white;
+            padding: 60px 0 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+            padding-bottom: 35px;
+        }
+
+        footer h3 {
+            color: var(--gold);
+            font-size: 16px;
+            margin-bottom: 18px;
+        }
+
+        footer p,
+        footer a {
+            color: #c2cbd6;
+            font-size: 13px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin: 9px 0;
+        }
+
+        footer a:hover {
+            color: var(--gold);
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,.12);
+            padding-top: 20px;
+            color: #9aa8ba;
+            font-size: 12px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 950px) {
+            .nav-links {
+                gap: 12px;
+            }
+
+            .photo-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 768px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 85px;
+                left: 0;
+                width: 100%;
+                background: var(--navy);
+                flex-direction: column;
+                align-items: stretch;
+                padding: 20px 5%;
+                gap: 0;
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .nav-links a {
+                padding: 12px 0;
+                border-bottom: 1px solid rgba(255,255,255,.1);
+            }
+
+            .nav-links .contact-btn {
+                text-align: center;
+                margin-top: 12px;
+            }
+
+            .video-grid,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media(max-width: 550px) {
+            .photo-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-item {
+                height: 250px;
+            }
+
+            .brand-text h2 {
+                font-size: 15px;
+            }
+
+            .brand img {
+                width: 52px;
+                height: 52px;
+            }
+
+            .hero {
+                min-height: 380px;
+            }
+
+            .lightbox {
+                padding: 15px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="container navbar">
+
+        <a href="index.html" class="brand">
+
+            <img src="./ShiverMine Global Resources Corporate Logo.png"
+                 alt="ShiverMine Global Resources Logo">
+
+            <div class="brand-text">
+                <h2>SHIVERMINE</h2>
+                <span>GLOBAL RESOURCES</span>
+            </div>
+
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="industries.html">Industries</a>
+            <a href="projects.html">Projects</a>
+            <a href="gallery.html" class="active">Gallery</a>
+            <a href="contact.html" class="contact-btn">Contact Us</a>
+
+        </nav>
+
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-label">Media & Project Showcase</span>
+
+        <h1>Our Gallery</h1>
+
+        <p>
+            A visual presentation of our business activities,
+            industry interests, project developments and
+            corporate engagements.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="gallery.html" class="btn btn-gold">
+                Explore Gallery
+            </a>
+
+            <a href="projects.html" class="btn btn-outline">
+                View Projects
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTRODUCTION -->
+
+<section class="intro">
+
+    <div class="container">
+
+        <span class="section-label">Inside ShiverMine</span>
+
+        <h2 class="section-title">
+            Pictures, Videos & Business Highlights
+        </h2>
+
+        <p>
+            Welcome to the official gallery of ShiverMine Global
+            Resources. This page provides a visual platform for
+            showcasing company activities, business engagements,
+            projects, facilities and industry-related developments.
+            Browse our photographs and videos to learn more about
+            our business interests and corporate activities.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- GALLERY NAVIGATION -->
+
+<section class="gallery-navigation" id="gallery-content">
+
+    <div class="container">
+
+        <div class="gallery-tabs">
+
+            <button class="tab-btn active" data-tab="photos">
+                <span aria-hidden="true">▧</span> Photo Gallery
+            </button>
+
+            <button class="tab-btn" data-tab="videos">
+                <span aria-hidden="true">▶</span> Video Gallery
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PHOTO GALLERY -->
+
+<section class="gallery-section active" id="photos">
+
+    <div class="container">
+
+        <div class="gallery-heading">
+
+            <span class="section-label">Photographs</span>
+
+            <h2 class="section-title">Our Photo Gallery</h2>
+
+            <p>
+                Explore photographs representing our different
+                business sectors and project interests.
+            </p>
+
+        </div>
+
+        <!-- PHOTO FILTERS -->
+
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All Photos
+            </button>
+
+            <button class="filter-btn" data-filter="mining">
+                Mining
+            </button>
+
+            <button class="filter-btn" data-filter="construction">
+                Construction
+            </button>
+
+            <button class="filter-btn" data-filter="trading">
+                Trading
+            </button>
+
+            <button class="filter-btn" data-filter="import">
+                Import & Export
+            </button>
+
+            <button class="filter-btn" data-filter="energy">
+                Oil & Gas
+            </button>
+
+        </div>
+
+        <!-- PHOTO GRID -->
+
+        <div class="photo-grid" id="photoGrid">
+
+            <div class="gallery-item"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View mining and mineral resources photograph"
+                 data-category="mining"
+                 data-title="Mining and Mineral Resources">
+
+                <img src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=85"
+                     alt="Mining and mineral resources">
+
+                <div class="view-icon">+</div>
+
+                <div class="gallery-overlay">
+                    <h3>Mining & Mineral Resources</h3>
+                    <p>Mining industry and resources</p>
+                </div>
+
+            </div>
+
+            <div class="gallery-item"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View construction photograph"
+                 data-category="construction"
+                 data-title="Construction and Infrastructure">
+
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=85"
+                     alt="Construction and infrastructure development">
+
+                <div class="view-icon">+</div>
+
+                <div class="gallery-overlay">
+                    <h3>Construction</h3>
+                    <p>Building and infrastructure</p>
+                </div>
+
+            </div>
+
+            <div class="gallery-item"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View trading photograph"
+                 data-category="trading"
+                 data-title="Trading and Distribution">
+
+                <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=85"
+                     alt="Trading and distribution activities">
+
+                <div class="view-icon">+</div>
+
+                <div class="gallery-overlay">
+                    <h3>General Trading</h3>
+                    <p>Commercial supply and distribution</p>
+                </div>
+
+            </div>
+
+            <div class="gallery-item"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View import and export photograph"
+                 data-category="import"
+                 data-title="International Trade">
+
+                <img src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=85"
+                     alt="International import and export trade">
+
+                <div class="view-icon">+</div>
+
+                <div class="gallery-overlay">
+                    <h3>Import & Export</h3>
+                    <p>International trade and logistics</p>
+                </div>
+
+            </div>
+
+            <div class="gallery-item"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View oil and gas photograph"
+                 data-category="energy"
+                 data-title="Oil and Gas Industry">
+
+                <img src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=85"
+                     alt="Oil and gas industry">
+
+                <div class="view-icon">+</div>
+
+                <div class="gallery-overlay">
+                    <h3>Oil & Gas</h3>
+                    <p>Energy industry opportunities</p>
+                </div>
+
+            </div>
+
+            <div class="gallery-item"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View commercial operations photograph"
+                 data-category="trading"
+                 data-title="Business and Commercial Operations">
+
+                <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=85"
+                     alt="Business and commercial operations">
+
+                <div class="view-icon">+</div>
+
+                <div class="gallery-overlay">
+                    <h3>Commercial Operations</h3>
+                    <p>Business and exchange activities</p>
+                </div>
+
+            </div>
+            <!-- ######### -->
+            <div class="gallery-item"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View mining and mineral resources photograph"
+                 data-category="mining"
+                 data-title="Mining and Mineral Resources">
+
+                <img src="./IMG-20261124-WA0019.jpg"
+                     alt="Mining and mineral resources">
+
+                <div class="view-icon">+</div>
+
+                <div class="gallery-overlay">
+                    <h3>Mining & Mineral Resources</h3>
+                    <p>Mining industry and resources</p>
+                </div>
+                
+            </div>
+            <div class="gallery-item"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View mining and mineral resources photograph"
+                 data-category="mining"
+                 data-title="Mining and Mineral Resources">
+
+                <img src="./IMG-20261124-WA0021.jpg"
+                     alt="Mining and mineral resources">
+
+                <div class="view-icon">+</div>
+
+                <div class="gallery-overlay">
+                    <h3>Mining & Mineral Resources</h3>
+                    <p>Mining industry and resources</p>
+                </div>
+
+            </div>
+
+            <div class="gallery-item"
+                 tabindex="0"
+                 role="button"
+                 aria-label="View mining and mineral resources photograph"
+                 data-category="mining"
+                 data-title="Mining and Mineral Resources">
+
+                <img src="./IMG-20261124-WA0017.jpg"
+                     alt="Mining and mineral resources">
+
+                <div class="view-icon">+</div>
+
+                <div class="gallery-overlay">
+                    <h3>Mining & Mineral Resources</h3>
+                    <p>Mining industry and resources</p>
+                </div>
+
+            </div>
+<!-- ###### -->
+            <div class="empty-message" id="emptyPhotos">
+                No photographs are available in this category.
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VIDEO GALLERY -->
+
+<section class="gallery-section" id="videos">
+
+    <div class="container">
+
+        <div class="gallery-heading">
+
+            <span class="section-label">Company Videos</span>
+
+            <h2 class="section-title">Our Video Gallery</h2>
+
+            <p>
+                Watch company presentations, project footage,
+                business activities and other corporate videos.
+            </p>
+
+        </div>
+
+        <div class="video-grid">
+
+            <!-- VIDEO 1 -->
+
+            <div class="video-card">
+
+                <div class="video-frame">
+
+                    <video controls preload="metadata"
+                           poster="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80">
+
+                        <source src="assets/videos/company-overview.mp4"
+                                type="video/mp4">
+
+                        Your browser does not support video playback.
+
+                    </video>
+
+                </div>
+
+                <div class="video-info">
+                    <h3>Company Overview</h3>
+
+                    <p>
+                        An introduction to ShiverMine Global
+                        Resources, our business interests and
+                        corporate vision.
+                    </p>
+
+                    <span class="video-category">Corporate</span>
+                </div>
+
+            </div>
+
+            <!-- VIDEO 2 -->
+
+            <div class="video-card">
+
+                <div class="video-frame">
+
+                    <video controls preload="metadata"
+                           poster="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=80">
+
+                        <source src="assets/videos/mining-project.mp4"
+                                type="video/mp4">
+
+                        Your browser does not support video playback.
+
+                    </video>
+
+                </div>
+
+                <div class="video-info">
+                    <h3>Mining & Resources</h3>
+
+                    <p>
+                        Video showcase for mineral resources
+                        and mining-related business activities.
+                    </p>
+
+                    <span class="video-category">Mining</span>
+                </div>
+
+            </div>
+
+            <!-- VIDEO 3 -->
+
+            <div class="video-card">
+
+                <div class="video-frame">
+
+                    <video controls preload="metadata"
+                           poster="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80">
+
+                        <source src="assets/videos/construction-project.mp4"
+                                type="video/mp4">
+
+                        Your browser does not support video playback.
+
+                    </video>
+
+                </div>
+
+                <div class="video-info">
+                    <h3>Construction & Infrastructure</h3>
+
+                    <p>
+                        A video presentation of construction
+                        and infrastructure-related activities.
+                    </p>
+
+                    <span class="video-category">Construction</span>
+                </div>
+
+            </div>
+
+            <!-- VIDEO 4 -->
+
+            <div class="video-card">
+
+                <div class="video-frame">
+
+                    <video controls preload="metadata"
+                           poster="https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80">
+
+                        <source src="assets/videos/trading-logistics.mp4"
+                                type="video/mp4">
+
+                        Your browser does not support video playback.
+
+                    </video>
+                    
+                </div>
+
+                <div class="video-info">
+                    <h3>Trading & Logistics</h3>
+
+                    <p>
+                        A showcase of commercial trade,
+                        procurement and logistics activities.
+                    </p>
+
+                    <span class="video-category">Trading</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p style="text-align:center;color:#68788d;font-size:12px;margin-top:25px;">
+            Video samples will display once the corresponding
+            company video files have been added to the website.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- LIGHTBOX -->
+
+<div class="lightbox" id="lightbox"
+     role="dialog"
+     aria-modal="true"
+     aria-label="Image preview">
+
+    <button class="lightbox-close"
+            id="lightboxClose"
+            aria-label="Close image preview">&times;</button>
+
+    <div class="lightbox-content">
+
+        <img src="" alt="" id="lightboxImage">
+
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+
+    </div>
+
+</div>
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <span class="section-label">Discover More</span>
+
+        <h2>Interested in Our Projects?</h2>
+
+        <p>
+            Explore our project portfolio and discover business
+            opportunities across our industries. Contact our team
+            to discuss potential collaborations and partnerships.
+        </p>
+
+        <a href="projects.html" class="btn btn-gold">
+            Explore Our Projects
+        </a>
+
+        <a href="contact.html" class="btn btn-outline">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <h3>SHIVERMINE GLOBAL RESOURCES</h3>
+
+                <p>
+                    A diversified business enterprise focused on
+                    mining, construction, trading, international
+                    commerce and energy-related opportunities.
+                    Building connections and creating opportunities
+                    across industries.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="industries.html">Industries</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+
+            </div>
+
+            <div>
+
+                <h3>Gallery Categories</h3>
+
+                <ul>
+                    <li><a href="media.html" data-open-tab="photos">Photographs</a></li>
+                    <li><a href="media.html" data-open-tab="videos">Videos</a></li>
+                    <li><a href="projects.html">Project Showcase</a></li>
+                    <li><a href="industries.html">Our Industries</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            &copy; <span id="year"></span>
+            ShiverMine Global Resources. All Rights Reserved.
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+    // MOBILE NAVIGATION
+
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = navLinks.classList.toggle("show");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.innerHTML = isOpen ? "&times;" : "☰";
+
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            navLinks.classList.remove("show");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.innerHTML = "☰";
+
+        });
+
+    });
+
+    // GALLERY TABS
+
+    const tabButtons = document.querySelectorAll(".tab-btn");
+    const gallerySections = document.querySelectorAll(".gallery-section");
+
+    function openGallery(tabName) {
+
+        tabButtons.forEach(button => {
+
+            button.classList.toggle(
+                "active",
+                button.dataset.tab === tabName
+            );
+
+        });
+
+        gallerySections.forEach(section => {
+
+            section.classList.toggle(
+                "active",
+                section.id === tabName
+            );
+
+        });
+
+    }
+
+    tabButtons.forEach(button => {
+
+        button.addEventListener("click", () => {
+
+            openGallery(button.dataset.tab);
+
+        });
+
+    });
+
+    document.querySelectorAll("[data-open-tab]").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            openGallery(link.dataset.openTab);
+
+        });
+
+    });
+
+    // PHOTO FILTERING
+
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const galleryItems = document.querySelectorAll(".gallery-item");
+    const emptyPhotos = document.getElementById("emptyPhotos");
+
+    filterButtons.forEach(button => {
+
+        button.addEventListener("click", function () {
+
+            filterButtons.forEach(btn =>
+                btn.classList.remove("active")
+            );
+
+            this.classList.add("active");
+
+            const category = this.dataset.filter;
+            let visibleCount = 0;
+
+            galleryItems.forEach(item => {
+
+                const matches =
+                    category === "all" ||
+                    item.dataset.category === category;
+
+                item.style.display = matches ? "block" : "none";
+
+                if (matches) visibleCount++;
+
+            });
+
+            emptyPhotos.style.display =
+                visibleCount === 0 ? "block" : "none";
+
+        });
+
+    });
+
+    // IMAGE LIGHTBOX
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = document.getElementById("lightboxImage");
+    const lightboxCaption = document.getElementById("lightboxCaption");
+    const lightboxClose = document.getElementById("lightboxClose");
+
+    function showImage(item) {
+
+        const image = item.querySelector("img");
+
+        lightboxImage.src = image.src;
+        lightboxImage.alt = image.alt;
+        lightboxCaption.textContent = item.dataset.title;
+
+        lightbox.classList.add("show");
+        document.body.style.overflow = "hidden";
+
+        lightboxClose.focus();
+
+    }
+
+    galleryItems.forEach(item => {
+
+        item.addEventListener("click", () => showImage(item));
+
+        item.addEventListener("keydown", event => {
+
+            if (event.key === "Enter" || event.key === " ") {
+
+                event.preventDefault();
+                showImage(item);
+
+            }
+
+        });
+
+    });
+
+    function closeLightbox() {
+
+        lightbox.classList.remove("show");
+        document.body.style.overflow = "";
+
+    }
+
+    lightboxClose.addEventListener("click", closeLightbox);
+
+    lightbox.addEventListener("click", event => {
+
+        if (event.target === lightbox) {
+            closeLightbox();
+        }
+
+    });
+
+    document.addEventListener("keydown", event => {
+
+        if (event.key === "Escape") {
+            closeLightbox();
+        }
+
+    });
+
+    // COPYRIGHT YEAR
+
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+
+</script>
+
+</body>
+</html>

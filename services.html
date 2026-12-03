@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Services | ShiverMine Global Resources</title>
+
+<meta name="description" content="Explore ShiverMine Global Resources services in mining, solid minerals, construction, engineering, trading, importation, exportation, exchange and oil and gas.">
+
+<meta name="keywords" content="ShiverMine services, mining services Nigeria, solid minerals, construction, engineering, importation, exportation, trading, oil and gas, exchange">
+
+<meta name="author" content="ShiverMine Global Resources">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#081b35">
+
+<meta property="og:title" content="Services | ShiverMine Global Resources">
+<meta property="og:description" content="Discover our diversified business services. Building Value. Powering Progress.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="shivermine-logo.png">
+
+<!-- Replace with your actual domain -->
+<link rel="canonical" href="https://www.example.com/services.html">
+<link rel="shortcut icon" href="./ShiverMine Global Resources Corporate Logo.png" type="image/x-icon">
+
+<style>
+
+/* GENERAL */
+
+:root {
+    --navy:#081b35;
+    --blue:#12396a;
+    --gold:#d8a63d;
+    --gold-light:#f1c86a;
+    --white:#fff;
+    --ink:#172235;
+    --muted:#687487;
+    --light:#f5f7fa;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+    scroll-padding-top:100px;
+}
+
+body {
+    font-family:Arial,Helvetica,sans-serif;
+    color:var(--ink);
+    line-height:1.7;
+}
+
+a {
+    text-decoration:none;
+    color:inherit;
+}
+
+.container {
+    width:min(1180px,92%);
+    margin:auto;
+}
+
+section {
+    padding:80px 0;
+}
+
+.eyebrow {
+    color:#bd8529;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:3px;
+    margin-bottom:13px;
+}
+
+.section-title {
+    font-size:clamp(30px,4vw,44px);
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.section-title span {
+    color:#bd8529;
+}
+
+.section-description {
+    color:var(--muted);
+    font-size:14px;
+    max-width:700px;
+}
+
+/* TOP BAR */
+
+.topbar {
+    background:#06152a;
+    color:white;
+    padding:9px 0;
+    font-size:11px;
+    letter-spacing:1px;
+}
+
+.topbar .container {
+    display:flex;
+    justify-content:space-between;
+    gap:15px;
+}
+
+/* HEADER */
+
+header {
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:white;
+    box-shadow:0 3px 15px #00000012;
+}
+
+nav {
+    min-height:85px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo img {
+    width:175px;
+    height:70px;
+    object-fit:contain;
+}
+
+.navlinks {
+    display:flex;
+    align-items:center;
+    gap:23px;
+}
+
+.navlinks a {
+    font-size:13px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.navlinks a:hover,
+.navlinks a.active {
+    color:var(--gold);
+}
+
+.contact-btn {
+    background:var(--navy);
+    color:white!important;
+    padding:12px 18px;
+}
+
+.menu {
+    display:none;
+    border:none;
+    background:none;
+    font-size:27px;
+    color:var(--navy);
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height:440px;
+    display:flex;
+    align-items:center;
+    color:white;
+
+    background:
+    linear-gradient(90deg,
+    rgba(5,19,39,.96),
+    rgba(7,27,53,.78)),
+    url("https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+}
+
+.hero-content {
+    padding:75px 0;
+}
+
+.hero h1 {
+    font-size:clamp(40px,6vw,68px);
+    line-height:1.12;
+    margin-bottom:20px;
+}
+
+.hero h1 span {
+    color:var(--gold-light);
+}
+
+.hero p {
+    max-width:680px;
+    color:#e1e8f0;
+    font-size:16px;
+}
+
+.breadcrumb {
+    margin-top:25px;
+    font-size:13px;
+}
+
+.breadcrumb a {
+    color:var(--gold-light);
+}
+
+/* INTRODUCTION */
+
+.intro {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.intro-image {
+    min-height:340px;
+    overflow:hidden;
+}
+
+.intro-image img {
+    width:100%;
+    height:340px;
+    object-fit:cover;
+}
+
+.intro-text p {
+    color:var(--muted);
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+/* SERVICES OVERVIEW */
+
+.services-section {
+    background:var(--light);
+}
+
+.heading {
+    margin-bottom:40px;
+}
+
+.services-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.service-card {
+    background:white;
+    border:1px solid #e7ebf0;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.service-card:hover {
+    transform:translateY(-7px);
+    border-color:var(--gold);
+    box-shadow:0 10px 25px #00000010;
+}
+
+.service-image {
+    height:200px;
+    overflow:hidden;
+}
+
+.service-image img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:.4s;
+}
+
+.service-card:hover img {
+    transform:scale(1.07);
+}
+
+.service-content {
+    padding:25px;
+}
+
+.service-number {
+    font-size:11px;
+    color:#bd8529;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.service-content h3 {
+    font-size:19px;
+    margin:10px 0;
+}
+
+.service-content p {
+    color:var(--muted);
+    font-size:13px;
+}
+
+.service-content ul {
+    padding-left:18px;
+    margin-top:15px;
+    color:#536174;
+    font-size:12px;
+}
+
+.service-content li {
+    margin:5px 0;
+}
+
+.enquiry-link {
+    display:inline-block;
+    margin-top:20px;
+    color:#bd8529;
+    font-size:12px;
+    font-weight:bold;
+}
+
+/* DETAILED SERVICES */
+
+.detail-section {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:55px;
+    align-items:center;
+}
+
+.detail-section:nth-child(even) {
+    background:var(--light);
+}
+
+.detail-image {
+    width:100%;
+    height:370px;
+    object-fit:cover;
+}
+
+.detail-content h3 {
+    font-size:27px;
+    margin-bottom:15px;
+}
+
+.detail-content p {
+    font-size:14px;
+    color:var(--muted);
+    margin-bottom:15px;
+}
+
+.detail-content ul {
+    padding-left:20px;
+    color:#536174;
+    font-size:13px;
+}
+
+.detail-content li {
+    margin:8px 0;
+}
+
+.gold-button {
+    display:inline-block;
+    margin-top:22px;
+    background:linear-gradient(110deg,#c28b2c,#f1c86a);
+    color:#101d30;
+    padding:13px 22px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+/* WHY US */
+
+.why-section {
+    background:var(--navy);
+    color:white;
+}
+
+.why-section .section-title {
+    color:white;
+}
+
+.why-section .section-description {
+    color:#c4cfdd;
+}
+
+.why-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-top:35px;
+}
+
+.why-card {
+    border:1px solid #ffffff30;
+    padding:25px;
+}
+
+.why-card .icon {
+    color:var(--gold-light);
+    font-size:30px;
+}
+
+.why-card h3 {
+    font-size:17px;
+    margin:12px 0;
+}
+
+.why-card p {
+    color:#c4cfdd;
+    font-size:13px;
+}
+
+/* CTA */
+
+.cta {
+    background:
+    linear-gradient(90deg,#06152af2,#12396ac9),
+    url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=85")
+    center/cover;
+    color:white;
+}
+
+.cta-content {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:25px;
+}
+
+.cta h2 {
+    font-size:clamp(28px,4vw,42px);
+}
+
+.cta p {
+    color:#dce4ee;
+    font-size:14px;
+    margin-top:10px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display:grid;
+    grid-template-columns:1fr 1.2fr;
+    gap:45px;
+}
+
+.contact-info p {
+    color:var(--muted);
+    font-size:14px;
+    margin:15px 0;
+}
+
+.contact-form {
+    background:var(--light);
+    padding:30px;
+}
+
+.contact-form h3 {
+    margin-bottom:15px;
+}
+
+.contact-form label {
+    display:block;
+    font-size:12px;
+    font-weight:bold;
+    margin:12px 0;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width:100%;
+    padding:13px;
+    margin-top:7px;
+    border:1px solid #dce2e9;
+    font:14px Arial;
+}
+
+.contact-form button {
+    border:none;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+footer {
+    background:#06152a;
+    color:white;
+    padding:45px 0 18px;
+}
+
+.footer-grid {
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:35px;
+}
+
+.footer-logo {
+    width:190px;
+    background:white;
+}
+
+footer h3 {
+    font-size:15px;
+    margin-bottom:13px;
+}
+
+footer p,
+footer a {
+    color:#c4cfdd;
+    font-size:12px;
+}
+
+footer a {
+    display:block;
+    margin:8px 0;
+}
+
+footer a:hover {
+    color:var(--gold-light);
+}
+
+.copyright {
+    border-top:1px solid #ffffff22;
+    margin-top:30px;
+    padding-top:16px;
+    color:#aab7c8;
+    font-size:11px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+
+    .services-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .intro,
+    .detail-section {
+        grid-template-columns:1fr;
+    }
+
+    .why-grid {
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:650px) {
+
+    .menu {
+        display:block;
+    }
+
+    .navlinks {
+        display:none;
+        position:absolute;
+        top:85px;
+        left:0;
+        right:0;
+        background:white;
+        padding:25px;
+        flex-direction:column;
+        align-items:stretch;
+    }
+
+    .navlinks.open {
+        display:flex;
+    }
+
+    .services-grid,
+    .why-grid {
+        grid-template-columns:1fr;
+    }
+
+    .detail-image {
+        height:260px;
+    }
+
+    .cta-content {
+        display:block;
+    }
+
+    .footer-grid {
+        grid-template-columns:1fr 1fr;
+    }
+
+    .topbar .container span:last-child {
+        display:none;
+    }
+}
+
+@media(max-width:420px) {
+    .footer-grid {
+        grid-template-columns:1fr;
+    }
+
+    .hero h1 {
+        font-size:40px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    <div class="container">
+        <span>Building Value. Powering Progress.</span>
+        <span>Mining | Construction | Trading | Exchange | Oil & Gas</span>
+    </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<header>
+<nav class="container">
+
+    <a href="index.html" class="logo">
+        <img src="./ShiverMine Global Resources Corporate Logo.png"
+        alt="ShiverMine Global Resources Logo">
+    </a>
+
+    <button class="menu" id="menuBtn"
+    aria-label="Toggle navigation"
+    aria-expanded="false">☰</button>
+
+    <div class="navlinks" id="navLinks">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="industries.html">Industries</a>
+        <a href="projects.html">Projects</a>
+        <a href="gallery.html">Media</a>
+        <a href="contact.html" class="contact-btn">Contact Us</a>
+
+    </div>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero">
+<div class="container hero-content">
+
+    <p class="eyebrow">OUR EXPERTISE & CAPABILITIES</p>
+
+    <h1>
+        Services That<br>
+        <span>Create Value.</span>
+    </h1>
+
+    <p>
+        From mineral resources and infrastructure
+        development to international trade and energy,
+        ShiverMine Global Resources is positioned to
+        explore opportunities across multiple industries.
+    </p>
+
+    <div class="breadcrumb">
+        <a href="index.html">Home</a> / Services
+    </div>
+
+</div>
+</section>
+
+<!-- INTRODUCTION -->
+
+<section>
+<div class="container intro">
+
+    <div class="intro-image">
+        <img
+        src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=85"
+        alt="Engineering and construction operations">
+    </div>
+
+    <div class="intro-text">
+
+        <p class="eyebrow">WHAT WE OFFER</p>
+
+        <h2 class="section-title">
+            Integrated Services.<br>
+            <span>Endless Possibilities.</span>
+        </h2>
+
+        <p>
+            ShiverMine Global Resources operates across
+            strategic sectors of the economy, providing
+            services and pursuing commercial opportunities
+            in mining, construction, trading, importation,
+            exchange and oil and gas.
+        </p>
+
+        <p>
+            Our approach focuses on understanding client
+            requirements, building reliable partnerships
+            and delivering professional solutions that
+            support sustainable business growth.
+        </p>
+
+        <p>
+            We aim to maintain high standards of integrity,
+            responsibility, operational safety and
+            customer satisfaction.
+        </p>
+
+        <a href="services.html" class="gold-button">
+            EXPLORE OUR SERVICES →
+        </a>
+
+    </div>
+</div>
+</section>
+
+<!-- SERVICE CARDS -->
+
+<section class="services-section" id="all-services">
+<div class="container">
+
+    <div class="heading">
+
+        <p class="eyebrow">OUR BUSINESS PORTFOLIO</p>
+
+        <h2 class="section-title">
+            Our Core <span>Services</span>
+        </h2>
+
+        <p class="section-description">
+            Explore the different sectors in which
+            ShiverMine Global Resources conducts business
+            and develops commercial opportunities.
+        </p>
+
+    </div>
+
+    <div class="services-grid">
+
+        <!-- MINING -->
+
+        <article class="service-card">
+
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=900&q=85"
+                alt="Mining and mineral extraction">
+            </div>
+
+            <div class="service-content">
+
+                <span class="service-number">01 / MINING</span>
+
+                <h3>Mining & Mineral Resources</h3>
+
+                <p>
+                    We pursue opportunities in solid minerals,
+                    mineral resources and associated
+                    commercial activities.
+                </p>
+
+                <ul>
+                    <li>Mineral exploration support</li>
+                    <li>Solid mineral sourcing</li>
+                    <li>Quarrying and extraction support</li>
+                    <li>Mineral processing and trading</li>
+                    <li>Mineral supply and distribution</li>
+                </ul>
+
+                <a class="enquiry-link"
+                href="contact.html">
+                    MINING ENQUIRY →
+                </a>
+
+            </div>
+        </article>
+
+        <!-- CONSTRUCTION -->
+
+        <article class="service-card">
+
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=85"
+                alt="Construction and civil engineering">
+            </div>
+
+            <div class="service-content">
+
+                <span class="service-number">02 / CONSTRUCTION</span>
+
+                <h3>Construction & Engineering</h3>
+
+                <p>
+                    We support building, civil engineering
+                    and infrastructure development projects.
+                </p>
+
+                <ul>
+                    <li>Building construction</li>
+                    <li>Civil engineering works</li>
+                    <li>Road and infrastructure projects</li>
+                    <li>Construction materials supply</li>
+                    <li>Project procurement support</li>
+                </ul>
+
+                <a class="enquiry-link"
+                href="contact.html">
+                    CONSTRUCTION ENQUIRY →
+                </a>
+
+            </div>
+        </article>
+
+        <!-- TRADING -->
+
+        <article class="service-card">
+
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=85"
+                alt="International trading and shipping">
+            </div>
+
+            <div class="service-content">
+
+                <span class="service-number">03 / TRADING</span>
+
+                <h3>Trading & Importation</h3>
+
+                <p>
+                    We facilitate commercial sourcing,
+                    procurement, importation, exportation
+                    and product distribution.
+                </p>
+
+                <ul>
+                    <li>General merchandise</li>
+                    <li>International sourcing</li>
+                    <li>Import and export services</li>
+                    <li>Wholesale and distribution</li>
+                    <li>Commodity trading</li>
+                </ul>
+
+                <a class="enquiry-link"
+                href="contact.html">
+                    TRADING ENQUIRY →
+                </a>
+
+            </div>
+        </article>
+
+        <!-- EXCHANGE -->
+
+        <article class="service-card">
+
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=85"
+                alt="Financial exchange and commercial markets">
+            </div>
+
+            <div class="service-content">
+
+                <span class="service-number">04 / EXCHANGE</span>
+
+                <h3>Exchange & Commercial Services</h3>
+
+                <p>
+                    We explore permitted exchange-related
+                    business activities and commercial
+                    opportunities.
+                </p>
+
+                <ul>
+                    <li>Commercial exchange opportunities</li>
+                    <li>Business-to-business transactions</li>
+                    <li>Commodity exchange partnerships</li>
+                    <li>Trade facilitation</li>
+                    <li>Investment partnerships</li>
+                </ul>
+
+                <a class="enquiry-link"
+                href="contact.html">
+                    EXCHANGE ENQUIRY →
+                </a>
+
+            </div>
+        </article>
+
+        <!-- OIL AND GAS -->
+
+        <article class="service-card">
+
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=900&q=85"
+                alt="Oil and gas energy infrastructure">
+            </div>
+
+            <div class="service-content">
+
+                <span class="service-number">05 / ENERGY</span>
+
+                <h3>Oil & Gas</h3>
+
+                <p>
+                    We pursue opportunities in the oil and
+                    gas industry and related energy services.
+                </p>
+
+                <ul>
+                    <li>Petroleum products trading</li>
+                    <li>Gas-sector opportunities</li>
+                    <li>Energy procurement support</li>
+                    <li>Oilfield supply opportunities</li>
+                    <li>Energy-sector partnerships</li>
+                </ul>
+
+                <a class="enquiry-link"
+                href="contact.html">
+                    ENERGY ENQUIRY →
+                </a>
+
+            </div>
+        </article>
+
+        <!-- BUSINESS DEVELOPMENT -->
+
+        <article class="service-card">
+
+            <div class="service-image">
+                <img
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85"
+                alt="Business development and corporate partnership">
+            </div>
+
+            <div class="service-content">
+
+                <span class="service-number">06 / CORPORATE</span>
+
+                <h3>Business Development & Partnerships</h3>
+
+                <p>
+                    We encourage strategic relationships
+                    that create commercial value and
+                    support business expansion.
+                </p>
+
+                <ul>
+                    <li>Strategic business partnerships</li>
+                    <li>Commercial representation</li>
+                    <li>Procurement partnerships</li>
+                    <li>Investment opportunity development</li>
+                    <li>Corporate collaboration</li>
+                </ul>
+
+                <a class="enquiry-link"
+                href="contact.html">
+                    PARTNERSHIP ENQUIRY →
+                </a>
+
+            </div>
+        </article>
+
+    </div>
+
+</div>
+</section>
+
+<!-- MINING DETAIL -->
+
+<section class="detail-section">
+<div class="container detail-section">
+
+    <img class="detail-image"
+    src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&w=1000&q=85"
+    alt="Mining and mineral resources">
+
+    <div class="detail-content">
+
+        <p class="eyebrow">01 / NATURAL RESOURCES</p>
+
+        <h3>Mining & Mineral Resources</h3>
+
+        <p>
+            Our mining business focuses on mineral
+            resources and opportunities across the
+            solid minerals value chain. We aim to
+            establish commercial relationships for
+            responsible sourcing, extraction support,
+            processing and supply.
+        </p>
+
+        <ul>
+            <li>Solid mineral sourcing and supply</li>
+            <li>Exploration and extraction support</li>
+            <li>Mineral processing opportunities</li>
+            <li>Mineral marketing and distribution</li>
+        </ul>
+
+        <a href="contact.html" class="gold-button">
+            DISCUSS MINING OPPORTUNITIES →
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+<!-- CONSTRUCTION DETAIL -->
+
+<section class="detail-section">
+<div class="container detail-section">
+
+    <div class="detail-content">
+
+        <p class="eyebrow">02 / INFRASTRUCTURE</p>
+
+        <h3>Construction & Engineering</h3>
+
+        <p>
+            We seek opportunities in construction,
+            building development and engineering
+            services, with a focus on quality,
+            efficiency, safety and responsible
+            project execution.
+        </p>
+
+        <ul>
+            <li>Building and civil construction</li>
+            <li>Infrastructure development</li>
+            <li>Construction materials procurement</li>
+            <li>Engineering and project support</li>
+        </ul>
+
+        <a href="contact.html" class="gold-button">
+            DISCUSS A PROJECT →
+        </a>
+
+    </div>
+
+    <img class="detail-image"
+    src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=85"
+    alt="Construction and engineering">
+
+</div>
+</section>
+
+<!-- TRADING DETAIL -->
+
+<section class="detail-section">
+<div class="container detail-section">
+
+    <img class="detail-image"
+    src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=1000&q=85"
+    alt="International trade and shipping">
+
+    <div class="detail-content">
+
+        <p class="eyebrow">03 / GLOBAL COMMERCE</p>
+
+        <h3>Trading, Importation & Exportation</h3>
+
+        <p>
+            Our trading operations are focused on
+            sourcing products, establishing supply
+            relationships and facilitating the movement
+            of goods across local and international markets.
+        </p>
+
+        <ul>
+            <li>Import and export of goods</li>
+            <li>General merchandise</li>
+            <li>Wholesale and retail supply</li>
+            <li>International procurement</li>
+            <li>Commodity trading</li>
+        </ul>
+
+        <a href="contact.html" class="gold-button">
+            START A TRADE ENQUIRY →
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+<!-- EXCHANGE DETAIL -->
+
+<section class="detail-section">
+<div class="container detail-section">
+
+    <div class="detail-content">
+
+        <p class="eyebrow">04 / COMMERCIAL EXCHANGE</p>
+
+        <h3>Exchange & Commercial Services</h3>
+
+        <p>
+            We seek opportunities in commercial
+            exchange, trade facilitation and business
+            partnerships, operating within applicable
+            legal and regulatory frameworks.
+        </p>
+
+        <ul>
+            <li>Commercial exchange arrangements</li>
+            <li>Business-to-business transactions</li>
+            <li>Commodity trading partnerships</li>
+            <li>Permitted financial and exchange services</li>
+        </ul>
+
+        <a href="contact.html" class="gold-button">
+            MAKE AN ENQUIRY →
+        </a>
+
+    </div>
+
+    <img class="detail-image"
+    src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=85"
+    alt="Commercial exchange and markets">
+
+</div>
+</section>
+
+<!-- OIL AND GAS DETAIL -->
+
+<section class="detail-section">
+<div class="container detail-section">
+
+    <img class="detail-image"
+    src="https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1000&q=85"
+    alt="Oil and gas infrastructure">
+
+    <div class="detail-content">
+
+        <p class="eyebrow">05 / ENERGY</p>
+
+        <h3>Oil & Gas</h3>
+
+        <p>
+            Our energy-sector interests include
+            opportunities in petroleum products,
+            gas-related activities, supply arrangements
+            and partnerships across the oil and gas
+            value chain.
+        </p>
+
+        <ul>
+            <li>Petroleum products trading</li>
+            <li>Gas-sector opportunities</li>
+            <li>Energy products procurement</li>
+            <li>Oilfield and industrial supplies</li>
+            <li>Energy business partnerships</li>
+        </ul>
+
+        <a href="contact.html" class="gold-button">
+            DISCUSS ENERGY OPPORTUNITIES →
+        </a>
+
+    </div>
+
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-section">
+<div class="container">
+
+    <p class="eyebrow">THE SHIVERMINE ADVANTAGE</p>
+
+    <h2 class="section-title">
+        Why Work <span>With Us?</span>
+    </h2>
+
+    <p class="section-description">
+        We aim to build lasting relationships through
+        professional service, responsible business
+        practices and a commitment to value creation.
+    </p>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <div class="icon">◇</div>
+            <h3>Integrity</h3>
+            <p>
+                We value transparency, honesty
+                and accountability in every engagement.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <div class="icon">✦</div>
+            <h3>Professionalism</h3>
+            <p>
+                We seek to maintain high standards
+                across our business operations.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <div class="icon">◎</div>
+            <h3>Partnership</h3>
+            <p>
+                We build constructive relationships
+                with clients, suppliers and stakeholders.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <div class="icon">⬡</div>
+            <h3>Innovation</h3>
+            <p>
+                We explore practical solutions and
+                new opportunities for growth.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <div class="icon">♧</div>
+            <h3>Responsibility</h3>
+            <p>
+                We recognise safety, environmental
+                protection and regulatory compliance.
+            </p>
+        </div>
+
+        <div class="why-card">
+            <div class="icon">↗</div>
+            <h3>Value Creation</h3>
+            <p>
+                We focus on sustainable opportunities
+                and meaningful business outcomes.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- CTA -->
+
+<section class="cta">
+<div class="container cta-content">
+
+    <div>
+        <p class="eyebrow">LET'S WORK TOGETHER</p>
+
+        <h2>
+            Have a Project or Business Opportunity?
+        </h2>
+
+        <p>
+            Speak with ShiverMine Global Resources
+            about your requirements and partnership ideas.
+        </p>
+    </div>
+
+    <a href="contact.html" class="gold-button">
+        CONTACT OUR TEAM →
+    </a>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container contact-grid">
+
+    <div class="contact-info">
+
+        <p class="eyebrow">BUSINESS ENQUIRIES</p>
+
+        <h2 class="section-title">
+            Let's Discuss Your
+            <span>Requirements.</span>
+        </h2>
+
+        <p>
+            Whether you are looking for a supplier,
+            contractor, trading partner or business
+            collaborator, we welcome your enquiry.
+        </p>
+
+        <p>
+            <strong>Email:</strong><br>
+            ugochukwu.okonkwo@uniport.edu.ng
+        </p>
+
+        <p>
+            <strong>Location:</strong><br>
+            Nigeria
+        </p>
+
+    </div>
+
+    <form class="contact-form" id="contactForm">
+
+        <h3>Send a Service Enquiry</h3>
+
+        <label>
+            Full Name
+            <input type="text" name="name"
+            placeholder="Your full name" required>
+        </label>
+
+        <label>
+            Email Address
+            <input type="email" name="email"
+            placeholder="Your email address" required>
+        </label>
+
+        <label>
+            Service Required
+
+            <select name="service" required>
+                <option value="">Select a service</option>
+                <option>Mining & Mineral Resources</option>
+                <option>Construction & Engineering</option>
+                <option>Trading & Importation</option>
+                <option>Exchange Services</option>
+                <option>Oil & Gas</option>
+                <option>Business Development</option>
+                <option>Other Enquiry</option>
+            </select>
+        </label>
+
+        <label>
+            Message
+
+            <textarea name="message" rows="5"
+            placeholder="Describe your requirements..."
+            required></textarea>
+        </label>
+
+        <button type="submit" class="gold-button">
+            SUBMIT ENQUIRY →
+        </button>
+
+        <p id="formStatus"
+        style="font-size:11px;margin-top:12px">
+            Your email application will open to submit the enquiry.
+        </p>
+
+    </form>
+
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+
+    <div class="footer-grid">
+
+        <div>
+            <img src="./ShiverMine Global Resources Corporate Logo.png"
+            alt="ShiverMine Global Resources Logo"
+            class="footer-logo">
+
+            <p style="margin-top:12px">
+                Building Value. Powering Progress.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="gallery.html">Media Gallery</a>
+        </div>
+
+        <div>
+            <h3>Get In Touch</h3>
+            <a href="contact.html">Business Enquiries</a>
+            <a href="projects.html">Our Projects</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © <span id="year"></span>
+        ShiverMine Global Resources.
+        All Rights Reserved.
+    </div>
+
+</div>
+</footer>
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// MOBILE MENU
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+
+    navLinks.classList.toggle("open");
+
+    const isOpen = navLinks.classList.contains("open");
+
+    menuBtn.textContent = isOpen ? "×" : "☰";
+
+    menuBtn.setAttribute("aria-expanded", isOpen);
+
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", function() {
+
+        navLinks.classList.remove("open");
+
+        menuBtn.textContent = "☰";
+
+        menuBtn.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+// COPYRIGHT YEAR
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+// CONTACT FORM
+
+document.getElementById("contactForm")
+.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const data = new FormData(this);
+
+    const name = data.get("name");
+    const email = data.get("email");
+    const service = data.get("service");
+    const message = data.get("message");
+
+    const subject = encodeURIComponent(
+        "Service Enquiry - " + service
+    );
+
+    const body = encodeURIComponent(
+        "Name: " + name +
+        "\nEmail: " + email +
+        "\nService: " + service +
+        "\n\nMessage:\n" + message
+    );
+
+    document.getElementById("formStatus").textContent =
+        "Opening your email application...";
+
+    window.location.href =
+        "mailto:info@yourdomain.com?subject=" +
+        subject + "&body=" + body;
+
+});
+
+</script>
+
+</body>
+</html>
